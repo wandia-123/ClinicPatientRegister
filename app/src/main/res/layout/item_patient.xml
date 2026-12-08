@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_margin="8dp"
+    android:background="#E0F2F1"
+    android:elevation="2dp">
+
+    <TextView
+        android:id="@+id/tvPatientName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Patient Name"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#004D40"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/tvPatientId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Patient ID"
+        android:textSize="14sp"
+        android:textColor="#222222"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvPatientDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gender, Age and Phone"
+        android:textSize="14sp"
+        android:textColor="#222222"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvPatientWard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ward"
+        android:textSize="14sp"
+        android:textColor="#222222"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvPatientAdmission"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Admission Status"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#075E59" />
+
+</LinearLayout>

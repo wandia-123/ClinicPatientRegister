@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ClinicPatientRegister</string>
+    <string-array name="ward_options">
+        <item>Outpatient</item>
+        <item>Maternity</item>
+        <item>Paediatrics</item>
+        <item>Surgical</item>
+    </string-array>
+    <string-array name="filter_ward_options">
+        <item>All Wards</item>
+        <item>Outpatient</item>
+        <item>Maternity</item>
+        <item>Paediatrics</item>
+        <item>Surgical</item>
+    </string-array>
+</resources>
